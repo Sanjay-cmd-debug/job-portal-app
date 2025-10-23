@@ -119,8 +119,8 @@ export const SearchBarSection = ({ onFiltersChange }) => {
           >
             <MenuItem value="">Preferred Location</MenuItem>
             <MenuItem value="Chennai">Chennai</MenuItem>
-            <MenuItem value="Coimbatore">Coimbatore</MenuItem>
-            <MenuItem value="Bangalore">Bangalore</MenuItem>
+            <MenuItem value="Hyderabad">Hyderabad</MenuItem>
+            <MenuItem value="Pune">Pune</MenuItem>
           </Select>
         </Box>
 
@@ -149,9 +149,9 @@ export const SearchBarSection = ({ onFiltersChange }) => {
             }}
           >
             <MenuItem value="">Job Type</MenuItem>
-            <MenuItem value="Full Time">Full Time</MenuItem>
             <MenuItem value="Part Time">Part Time</MenuItem>
             <MenuItem value="Contract">Contract</MenuItem>
+            <MenuItem value="Full Time">Full Time</MenuItem>
           </Select>
         </Box>
 

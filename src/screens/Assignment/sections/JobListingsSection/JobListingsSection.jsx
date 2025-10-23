@@ -1,7 +1,7 @@
 import { Box, Button, Chip, Stack, Typography } from "@mui/material";
 import React, { useState, useEffect } from "react";
 
-// ✅ store salary as an array [min, max]
+
 const jobListings = [
   {
     id: 1,
@@ -9,31 +9,31 @@ const jobListings = [
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-77-2.png",
     location: "Chennai",
     jobType: "Full Time",
-    salary: [50, 60],
+    salary: [50, 55],
   },
   {
     id: 5,
     title: "Node Js Developer",
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-79-2.png",
-    location: "Coimbatore",
+    location: "Hyderabad",
     jobType: "Part Time",
-    salary: [50, 60],
+    salary: [55, 60],
   },
   {
     id: 8,
     title: "UX/UI Designer",
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-78-1.png",
-    location: "Bangalore",
+    location: "Pune",
     jobType: "Contract",
-    salary: [50, 60],
+    salary: [60, 65],
   },
   {
     id: 2,
     title: "Full Stack Developer",
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-77-2.png",
-    location: "Coimbatore",
+    location: "Hyderabad",
     jobType: "Part Time",
-    salary: [60, 80],
+    salary: [65, 70],
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ const jobListings = [
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-79-1.png",
     location: "Chennai",
     jobType: "Full Time",
-    salary: [60, 80],
+    salary: [70, 75],
   },
   {
     id: 7,
@@ -49,21 +49,21 @@ const jobListings = [
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-78-1.png",
     location: "Chennai",
     jobType: "Full Time",
-    salary: [60, 80],
+    salary: [75, 80],
   },
   {
     id: 3,
     title: "Full Stack Developer",
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-77-2.png",
-    location: "Bangalore",
+    location: "Pune",
     jobType: "Contract",
-    salary: [80, 90],
+    salary: [75, 80],
   },
   {
     id: 6,
     title: "Node Js Developer",
     logo: "https://c.animaapp.com/mglzl09gSzk8BX/img/image-79-1.png",
-    location: "Bangalore",
+    location: "Pune",
     jobType: "Contract",
     salary: [80, 90],
   },
@@ -126,7 +126,7 @@ export const JobListingsSection = ({ filters }) => {
               bgcolor: "white",
               borderRadius: 3,
               boxShadow: "0px 0px 14px rgba(211, 211, 211, 0.15)",
-              width: 370,
+              width: 390,
               height: 347,
               position: "relative",
               p: 2.5,
